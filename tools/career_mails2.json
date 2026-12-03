@@ -1,0 +1,185 @@
+[
+ {
+  "domain": "altizon.com",
+  "emails": [
+   "jobs@altizon.com"
+  ],
+  "sources": {
+   "jobs@altizon.com": "https://altizon.com/careers"
+  },
+  "role_pages": [
+   "https://altizon.com/careers"
+  ]
+ },
+ {
+  "domain": "benchlinereports.com",
+  "emails": [
+   "hiring@benchlinereports.com"
+  ],
+  "sources": {
+   "hiring@benchlinereports.com": "https://benchlinereports.com/careers"
+  },
+  "role_pages": []
+ },
+ {
+  "domain": "fridaymediagroup.com",
+  "emails": [
+   "careers@fridaymediagroup.com"
+  ],
+  "sources": {
+   "careers@fridaymediagroup.com": "https://fridaymediagroup.com/careers"
+  },
+  "role_pages": [
+   "https://fridaymediagroup.com/careers"
+  ]
+ },
+ {
+  "domain": "getalchemystai.com",
+  "emails": [
+   "founders@getalchemystai.com",
+   "founders@getalchemystai.com",
+   "founders@getalchemystai.com",
+   "founders@getalchemystai.comcontact",
+   "founders@getalchemystai.comcontact",
+   "founders@getalchemystai.comcontact"
+  ],
+  "sources": {
+   "founders@getalchemystai.com": "https://getalchemystai.com/contact",
+   "founders@getalchemystai.comcontact": "https://getalchemystai.com/contact"
+  },
+  "role_pages": [
+   "https://getalchemystai.com/careers"
+  ]
+ },
+ {
+  "domain": "hevodata.com",
+  "emails": [
+   "careers@hevodata.com"
+  ],
+  "sources": {
+   "careers@hevodata.com": "https://hevodata.com/careers"
+  },
+  "role_pages": [
+   "https://hevodata.com/careers"
+  ]
+ },
+ {
+  "domain": "innovaccer.com",
+  "emails": [
+   "team@innovaccer.com"
+  ],
+  "sources": {
+   "team@innovaccer.com": "https://innovaccer.com/contact-us"
+  },
+  "role_pages": [
+   "https://innovaccer.com/about",
+   "https://innovaccer.com/careers"
+  ]
+ },
+ {
+  "domain": "noct.in",
+  "emails": [
+   "join@noct.in"
+  ],
+  "sources": {
+   "join@noct.in": "https://noct.in/contact"
+  },
+  "role_pages": [
+   "https://noct.in/join-us"
+  ]
+ },
+ {
+  "domain": "quadeye.com",
+  "emails": [
+   "career@quadeye.com",
+   "career@quadeye.com",
+   "career@quadeye.com",
+   "career@quadeye.com",
+   "career@quadeye.com",
+   "career@quadeye.com",
+   "career@quadeye.com",
+   "career@quadeye.com",
+   "career@quadeye.com"
+  ],
+  "sources": {
+   "career@quadeye.com": "https://quadeye.com/work-with-us"
+  },
+  "role_pages": [
+   "https://quadeye.com/careers",
+   "https://quadeye.com/jobs"
+  ]
+ },
+ {
+  "domain": "quantiphi.com",
+  "emails": [
+   "hr@quantiphi.com",
+   "hr@quantiphi.com",
+   "recruit@quantiphi.com",
+   "recruit@quantiphi.com"
+  ],
+  "sources": {
+   "hr@quantiphi.com": "https://quantiphi.com/contact-us",
+   "recruit@quantiphi.com": "https://quantiphi.com/contact-us"
+  },
+  "role_pages": [
+   "https://quantiphi.com/careers"
+  ]
+ },
+ {
+  "domain": "visnaix.com",
+  "emails": [
+   "careers@visnaix.com",
+   "careers@visnaix.com"
+  ],
+  "sources": {
+   "careers@visnaix.com": "https://visnaix.com/contact"
+  },
+  "role_pages": [
+   "https://visnaix.com/careers"
+  ]
+ },
+ {
+  "domain": "wadhwaniai.org",
+  "emails": [
+   "careers@wadhwaniai.org",
+   "careers@wadhwaniai.org"
+  ],
+  "sources": {
+   "careers@wadhwaniai.org": "https://wadhwaniai.org/contact-us"
+  },
+  "role_pages": [
+   "https://wadhwaniai.org/career",
+   "https://wadhwaniai.org/careers"
+  ]
+ },
+ {
+  "domain": "wingify.com",
+  "emails": [
+   "careers@wingify.com"
+  ],
+  "sources": {
+   "careers@wingify.com": "https://wingify.com/careers"
+  },
+  "role_pages": [
+   "https://wingify.com/careers",
+   "https://wingify.com/contact",
+   "https://wingify.com/contact-us"
+  ]
+ },
+ {
+  "domain": "zyte.com",
+  "emails": [
+   "jobs@zyte.com"
+  ],
+  "sources": {
+   "jobs@zyte.com": "https://zyte.com/contact-us"
+  },
+  "role_pages": [
+   "https://zyte.com/about",
+   "https://zyte.com/careers",
+   "https://zyte.com/contact",
+   "https://zyte.com/contact-us",
+   "https://zyte.com/jobs"
+  ]
+ }
+]
