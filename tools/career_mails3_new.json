@@ -1,0 +1,137 @@
+[
+ {
+  "domain": "vahan.ai",
+  "emails": [
+   "hr@vahan.ai"
+  ],
+  "sources": {
+   "hr@vahan.ai": "https://vahan.ai/careers"
+  }
+ },
+ {
+  "domain": "portea.com",
+  "emails": [
+   "hr@portea.com"
+  ],
+  "sources": {
+   "hr@portea.com": "https://portea.com/careers"
+  }
+ },
+ {
+  "domain": "tigeranalytics.com",
+  "emails": [
+   "careers@tigeranalytics.com"
+  ],
+  "sources": {
+   "careers@tigeranalytics.com": "https://tigeranalytics.com/careers"
+  }
+ },
+ {
+  "domain": "tarento.com",
+  "emails": [
+   "careers@tarento.com"
+  ],
+  "sources": {
+   "careers@tarento.com": "https://tarento.com/contact"
+  }
+ },
+ {
+  "domain": "incture.com",
+  "emails": [
+   "careers@incture.com"
+  ],
+  "sources": {
+   "careers@incture.com": "https://incture.com/careers"
+  }
+ },
+ {
+  "domain": "kanerika.com",
+  "emails": [
+   "hr@kanerika.com"
+  ],
+  "sources": {
+   "hr@kanerika.com": "https://kanerika.com/contact-us"
+  }
+ },
+ {
+  "domain": "smallcase.com",
+  "emails": [
+   "work@smallcase.com"
+  ],
+  "sources": {
+   "work@smallcase.com": "https://smallcase.com/about"
+  }
+ },
+ {
+  "domain": "instamojo.com",
+  "emails": [
+   "jobs@instamojo.com"
+  ],
+  "sources": {
+   "jobs@instamojo.com": "https://instamojo.com/contact"
+  }
+ },
+ {
+  "domain": "moneyview.in",
+  "emails": [
+   "career@moneyview.in"
+  ],
+  "sources": {
+   "career@moneyview.in": "https://moneyview.in/careers"
+  }
+ },
+ {
+  "domain": "browserstack.com",
+  "emails": [
+   "careers@browserstack.com"
+  ],
+  "sources": {
+   "careers@browserstack.com": "https://browserstack.com/careers"
+  }
+ },
+ {
+  "domain": "publicissapient.com",
+  "emails": [
+   "hiring@publicissapient.com"
+  ],
+  "sources": {
+   "hiring@publicissapient.com": "https://publicissapient.com/careers"
+  }
+ },
+ {
+  "domain": "zensar.com",
+  "emails": [
+   "careers@zensar.com"
+  ],
+  "sources": {
+   "careers@zensar.com": "https://zensar.com/contact-us"
+  }
+ },
+ {
+  "domain": "robosoftin.com",
+  "emails": [
+   "careers@robosoftin.com"
+  ],
+  "sources": {
+   "careers@robosoftin.com": "https://robosoftin.com/careers"
+  }
+ },
+ {
+  "domain": "bitsilica.com",
+  "emails": [
+   "careers@bitsilica.com"
+  ],
+  "sources": {
+   "careers@bitsilica.com": "https://bitsilica.com/contact"
+  }
+ },
+ {
+  "domain": "ceremorphic.com",
+  "emails": [
+   "careers@ceremorphic.com"
+  ],
+  "sources": {
+   "careers@ceremorphic.com": "https://ceremorphic.com/careers"
+  }
+ }
+]

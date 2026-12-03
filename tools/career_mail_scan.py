@@ -52,7 +52,8 @@ def scan_domain(domain):
 def main():
     from concurrent.futures import ThreadPoolExecutor
 
-    domains = json.load(open("tools/target_domains.json"))
+    domains_file = sys.argv[1] if len(sys.argv) > 1 else "tools/target_domains.json"
+    domains = json.load(open(domains_file))
     skip = ("amazon.com", "apple.com", "airbus.com", "amd.com", "microsoft.com", "google.com")
     domains = [d for d in domains if not d.endswith(skip)]
 
